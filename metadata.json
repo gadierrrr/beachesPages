@@ -1,0 +1,7 @@
+{
+  "name": "IslaFinder - Cayo Enrique",
+  "description": "A high-end travel destination portal for Puerto Rican islands, featuring real-time weather, interactive maps, and visitor information inspired by the IslaFinder design.",
+  "requestFramePermissions": [
+    "geolocation"
+  ]
+}
